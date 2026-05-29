@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  Requisitos funcionales:
+    RF-01 — Agregar tareas
+    RF-02 — Marcar tareas como completadas
+    RF-03 — Eliminar tareas
+
+  Requisitos no funcionales:
+    RNF-01 — Interfaz responsiva
+    RNF-02 — Código modular y mantenible
+  ============================================================
+-->
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <meta
+    name="author"
+    content="Genesis Larrea"
+  />
+
+  <title>To-Do List ISO 9001</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+
+    <div class="badge">
+      TO-DO LIST
+    </div>
+
+    <h1>
+      Gestión de Tareas
+    </h1>
+
+    <p class="subtitle">
+      Proyecto académico basado en ISO 9001
+    </p>
+
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- INPUT -->
+    <section class="input-section">
+
+      <div class="input-row">
+
+        <input
+          type="text"
+          id="task-input"
+          placeholder="Escribe una nueva tarea..."
+          maxlength="200"
+        />
+
+        <button id="add-btn">
+          + Agregar
+        </button>
+
+      </div>
+
+      <p id="error-msg"></p>
+
+    </section>
+
+    <!-- CONTROLES -->
+    <div class="controls">
+
+      <p class="stats" id="stats-text">
+        0 tareas
+      </p>
+
+      <div class="filter-btns">
+
+        <button
+          class="filter-btn active"
+          data-filter="all"
+        >
+          Todas
+        </button>
+
+        <button
+          class="filter-btn"
+          data-filter="pending"
+        >
+          Pendientes
+        </button>
+
+        <button
+          class="filter-btn"
+          data-filter="completed"
+        >
+          Completadas
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- LISTA -->
+    <ul id="task-list"></ul>
+
+    <!-- FOOTER CARD -->
+    <div class="card-footer">
+
+      <span class="footer-note">
+        Datos guardados automáticamente
+      </span>
+
+      <button id="clear-completed">
+        Limpiar completadas
+      </button>
+
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <p>
+      To-Do List · Versión 1.0.0 · ISO 9001
+    </p>
+
+  </footer>
+
+  <!-- JS -->
+  <script src="js/app.js"></script>
+
+</body>
+</html>
